@@ -1,0 +1,6 @@
+{
+  "name": "Soundpad Pro",
+  "description": "Soundboard de baixa latência para jogos e chamadas de voz com atalhos de teclado customizáveis.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
